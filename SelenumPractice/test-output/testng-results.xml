@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-07-29T20:51:52 IST" name="Default suite" finished-at="2025-07-29T20:51:52 IST" duration-ms="444">
+    <groups>
+    </groups>
+    <test started-at="2025-07-29T20:51:52 IST" name="Default test" finished-at="2025-07-29T20:51:52 IST" duration-ms="444">
+      <class name="PDFA11YValidation">
+        <test-method is-config="true" signature="lunchPDF()[pri:0, instance:PDFA11YValidation@5c90e579]" started-at="2025-07-29T20:51:52 IST" name="lunchPDF" finished-at="2025-07-29T20:51:52 IST" duration-ms="13" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- lunchPDF -->
+        <test-method signature="PDFValidation()[pri:0, instance:PDFA11YValidation@5c90e579]" started-at="2025-07-29T20:51:52 IST" name="PDFValidation" finished-at="2025-07-29T20:51:52 IST" duration-ms="389" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- PDFValidation -->
+      </class> <!-- PDFA11YValidation -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
