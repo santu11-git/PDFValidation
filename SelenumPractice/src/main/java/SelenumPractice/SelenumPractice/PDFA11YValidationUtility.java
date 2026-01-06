@@ -6,6 +6,8 @@ import org.languagetool.JLanguageTool;
 import org.languagetool.language.AmericanEnglish;
 import org.languagetool.rules.RuleMatch;
 
+// PDF A11Y Validation:
+
 import java.io.File;
 import java.util.List;
 

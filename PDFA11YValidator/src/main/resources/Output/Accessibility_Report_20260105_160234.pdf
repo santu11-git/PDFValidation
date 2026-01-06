@@ -1,0 +1,2390 @@
+%PDF-1.4
+%ˆ‰¸ﬂ
+1 0 obj
+<<
+/Type /Catalog
+/Version /1.4
+/Pages 2 0 R
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Kids [3 0 R 4 0 R]
+/Count 2
+>>
+endobj
+3 0 obj
+<<
+/Type /Page
+/MediaBox [0.0 0.0 595.27563 841.8898]
+/Parent 2 0 R
+/Contents [5 0 R 6 0 R]
+/Resources 7 0 R
+>>
+endobj
+4 0 obj
+<<
+/Type /Page
+/MediaBox [0.0 0.0 595.27563 841.8898]
+/Parent 2 0 R
+/Contents [8 0 R 9 0 R]
+/Resources 10 0 R
+>>
+endobj
+5 0 obj
+<<
+/Length 11885
+>>
+stream
+/F1 16 Tf
+BT
+45 781.88977 Td
+(PDF Accessibility Validation Report) Tj
+ET
+/F2 10 Tf
+BT
+45 761.88977 Td
+(Generated on: 05-Jan-2026 16:02:34) Tj
+ET
+BT
+45 749.88977 Td
+(Validated PDF: ACK203266690310825.pdf) Tj
+ET
+/F2 9 Tf
+0 0 0 rg
+BT
+45 723.88977 Td
+(Total Checks: 34) Tj
+ET
+0 g
+0 0.6 0 rg
+BT
+45 711.88977 Td
+(Pass: 14 \(41.2%\)) Tj
+ET
+0 g
+0.8 0 0 rg
+BT
+45 699.88977 Td
+(Fail: 15 \(44.1%\)) Tj
+ET
+0 g
+0 0.4 0.8 rg
+BT
+45 687.88977 Td
+(Info: 2 \(5.9%\)) Tj
+ET
+0 g
+0.90196 0.54902 0 rg
+BT
+45 675.88977 Td
+(Warning: 3 \(8.8%\)) Tj
+ET
+0 g
+/F1 11 Tf
+BT
+45 648.88977 Td
+(Validator: Metadata Validator) Tj
+ET
+0.70588 0.70588 0.70588 RG
+45 622.38977 505 16.5 re
+S
+/F1 9 Tf
+BT
+48 627.88977 Td
+(Page) Tj
+ET
+95 638.88977 m
+95 622.38977 l
+S
+/F1 9 Tf
+BT
+98 627.88977 Td
+(Validator) Tj
+ET
+195 638.88977 m
+195 622.38977 l
+S
+/F1 9 Tf
+BT
+198 627.88977 Td
+(Check Description) Tj
+ET
+340 638.88977 m
+340 622.38977 l
+S
+/F1 9 Tf
+BT
+343 627.88977 Td
+(Result) Tj
+ET
+400 638.88977 m
+400 622.38977 l
+S
+/F1 9 Tf
+BT
+403 627.88977 Td
+(Comments) Tj
+ET
+0.70588 0.70588 0.70588 RG
+45 609.88977 505 15.5 re
+S
+0 g
+BT
+/F2 9 Tf
+48 612.38977 Td
+(Page 1) Tj
+ET
+95 625.38977 m
+95 609.88977 l
+S
+0 g
+BT
+/F2 9 Tf
+98 612.38977 Td
+(MetadataValidator) Tj
+ET
+195 625.38977 m
+195 609.88977 l
+S
+0 g
+BT
+/F2 9 Tf
+198 612.38977 Td
+(Title Presence) Tj
+ET
+340 625.38977 m
+340 609.88977 l
+S
+0 0.6 0 rg
+BT
+/F2 9 Tf
+343 612.38977 Td
+(Pass) Tj
+ET
+400 625.38977 m
+400 609.88977 l
+S
+0 g
+BT
+/F2 9 Tf
+403 612.38977 Td
+(Acknowledgement PDF ITR1) Tj
+ET
+0 g
+0.96078 0.96078 0.96078 rg
+45 594.38977 505 15.5 re
+f
+0 g
+0.70588 0.70588 0.70588 RG
+45 594.38977 505 15.5 re
+S
+0 g
+BT
+/F2 9 Tf
+48 596.88977 Td
+(Page 1) Tj
+ET
+95 609.88977 m
+95 594.38977 l
+S
+0 g
+BT
+/F2 9 Tf
+98 596.88977 Td
+(MetadataValidator) Tj
+ET
+195 609.88977 m
+195 594.38977 l
+S
+0 g
+BT
+/F2 9 Tf
+198 596.88977 Td
+(Author Presence) Tj
+ET
+340 609.88977 m
+340 594.38977 l
+S
+0.8 0 0 rg
+BT
+/F2 9 Tf
+343 596.88977 Td
+(Fail) Tj
+ET
+400 609.88977 m
+400 594.38977 l
+S
+0 g
+BT
+/F2 9 Tf
+403 596.88977 Td
+(No author found) Tj
+ET
+0 g
+0.70588 0.70588 0.70588 RG
+45 578.88977 505 15.5 re
+S
+0 g
+BT
+/F2 9 Tf
+48 581.38977 Td
+(Page 1) Tj
+ET
+95 594.38977 m
+95 578.88977 l
+S
+0 g
+BT
+/F2 9 Tf
+98 581.38977 Td
+(MetadataValidator) Tj
+ET
+195 594.38977 m
+195 578.88977 l
+S
+0 g
+BT
+/F2 9 Tf
+198 581.38977 Td
+(PDF Version) Tj
+ET
+340 594.38977 m
+340 578.88977 l
+S
+0 0.4 0.8 rg
+BT
+/F2 9 Tf
+343 581.38977 Td
+(Info) Tj
+ET
+400 594.38977 m
+400 578.88977 l
+S
+0 g
+BT
+/F2 9 Tf
+403 581.38977 Td
+(Version: 1.4) Tj
+ET
+0 g
+0.96078 0.96078 0.96078 rg
+45 563.38977 505 15.5 re
+f
+0 g
+0.70588 0.70588 0.70588 RG
+45 563.38977 505 15.5 re
+S
+0 g
+BT
+/F2 9 Tf
+48 565.88977 Td
+(Page 1) Tj
+ET
+95 578.88977 m
+95 563.38977 l
+S
+0 g
+BT
+/F2 9 Tf
+98 565.88977 Td
+(MetadataValidator) Tj
+ET
+195 578.88977 m
+195 563.38977 l
+S
+0 g
+BT
+/F2 9 Tf
+198 565.88977 Td
+(Tagged PDF) Tj
+ET
+340 578.88977 m
+340 563.38977 l
+S
+0.8 0 0 rg
+BT
+/F2 9 Tf
+343 565.88977 Td
+(Fail) Tj
+ET
+400 578.88977 m
+400 563.38977 l
+S
+0 g
+BT
+/F2 9 Tf
+403 565.88977 Td
+(No structure tags found) Tj
+ET
+0 g
+0.70588 0.70588 0.70588 RG
+45 547.88977 505 15.5 re
+S
+0 g
+BT
+/F2 9 Tf
+48 550.38977 Td
+(Page 1) Tj
+ET
+95 563.38977 m
+95 547.88977 l
+S
+0 g
+BT
+/F2 9 Tf
+98 550.38977 Td
+(MetadataValidator) Tj
+ET
+195 563.38977 m
+195 547.88977 l
+S
+0 g
+BT
+/F2 9 Tf
+198 550.38977 Td
+(Language Definition) Tj
+ET
+340 563.38977 m
+340 547.88977 l
+S
+0.90196 0.54902 0 rg
+BT
+/F2 9 Tf
+343 550.38977 Td
+(Warning) Tj
+ET
+400 563.38977 m
+400 547.88977 l
+S
+0 g
+BT
+/F2 9 Tf
+403 550.38977 Td
+(No XMP metadata found) Tj
+ET
+0 g
+0.96078 0.96078 0.96078 rg
+45 532.38977 505 15.5 re
+f
+0 g
+0.70588 0.70588 0.70588 RG
+45 532.38977 505 15.5 re
+S
+0 g
+BT
+/F2 9 Tf
+48 534.88977 Td
+(Page 1) Tj
+ET
+95 547.88977 m
+95 532.38977 l
+S
+0 g
+BT
+/F2 9 Tf
+98 534.88977 Td
+(MetadataValidator) Tj
+ET
+195 547.88977 m
+195 532.38977 l
+S
+0 g
+BT
+/F2 9 Tf
+198 534.88977 Td
+(PDF/UA Conformance) Tj
+ET
+340 547.88977 m
+340 532.38977 l
+S
+0.90196 0.54902 0 rg
+BT
+/F2 9 Tf
+343 534.88977 Td
+(Warning) Tj
+ET
+400 547.88977 m
+400 532.38977 l
+S
+0 g
+BT
+/F2 9 Tf
+403 534.88977 Td
+(No metadata found) Tj
+ET
+0 g
+/F1 11 Tf
+BT
+45 519.38977 Td
+(Validator: Tag Structure Validator) Tj
+ET
+0.70588 0.70588 0.70588 RG
+45 492.88977 505 16.5 re
+S
+/F1 9 Tf
+BT
+48 498.38977 Td
+(Page) Tj
+ET
+95 509.38977 m
+95 492.88977 l
+S
+/F1 9 Tf
+BT
+98 498.38977 Td
+(Validator) Tj
+ET
+195 509.38977 m
+195 492.88977 l
+S
+/F1 9 Tf
+BT
+198 498.38977 Td
+(Check Description) Tj
+ET
+340 509.38977 m
+340 492.88977 l
+S
+/F1 9 Tf
+BT
+343 498.38977 Td
+(Result) Tj
+ET
+400 509.38977 m
+400 492.88977 l
+S
+/F1 9 Tf
+BT
+403 498.38977 Td
+(Comments) Tj
+ET
+0.70588 0.70588 0.70588 RG
+45 480.38977 505 15.5 re
+S
+0 g
+BT
+/F2 9 Tf
+48 482.88977 Td
+(Page 0) Tj
+ET
+95 495.88977 m
+95 480.38977 l
+S
+0 g
+BT
+/F2 9 Tf
+98 482.88977 Td
+(TagStructureValid...) Tj
+ET
+195 495.88977 m
+195 480.38977 l
+S
+0 g
+BT
+/F2 9 Tf
+198 482.88977 Td
+(Structure Tree Presence) Tj
+ET
+340 495.88977 m
+340 480.38977 l
+S
+0.8 0 0 rg
+BT
+/F2 9 Tf
+343 482.88977 Td
+(Fail) Tj
+ET
+400 495.88977 m
+400 480.38977 l
+S
+0 g
+BT
+/F2 9 Tf
+403 482.88977 Td
+(No structure tree root found) Tj
+ET
+0 g
+0.96078 0.96078 0.96078 rg
+45 453.38977 505 27 re
+f
+0 g
+0.70588 0.70588 0.70588 RG
+45 453.38977 505 27 re
+S
+0 g
+BT
+/F2 9 Tf
+48 467.38977 Td
+(Page 0) Tj
+ET
+95 480.38977 m
+95 453.38977 l
+S
+0 g
+BT
+/F2 9 Tf
+98 467.38977 Td
+(TagStructureValid...) Tj
+ET
+195 480.38977 m
+195 453.38977 l
+S
+0 g
+BT
+/F2 9 Tf
+198 467.38977 Td
+(Tagging of Content) Tj
+ET
+340 480.38977 m
+340 453.38977 l
+S
+0.8 0 0 rg
+BT
+/F2 9 Tf
+343 467.38977 Td
+(Fail) Tj
+ET
+400 480.38977 m
+400 453.38977 l
+S
+0 g
+BT
+/F2 9 Tf
+403 467.38977 Td
+(No tagging available to inspect) Tj
+ET
+BT
+/F2 9 Tf
+403 455.88977 Td
+(further) Tj
+ET
+0 g
+/F1 11 Tf
+BT
+45 440.38977 Td
+(Validator: Image Validator) Tj
+ET
+0.70588 0.70588 0.70588 RG
+45 413.88977 505 16.5 re
+S
+/F1 9 Tf
+BT
+48 419.38977 Td
+(Page) Tj
+ET
+95 430.38977 m
+95 413.88977 l
+S
+/F1 9 Tf
+BT
+98 419.38977 Td
+(Validator) Tj
+ET
+195 430.38977 m
+195 413.88977 l
+S
+/F1 9 Tf
+BT
+198 419.38977 Td
+(Check Description) Tj
+ET
+340 430.38977 m
+340 413.88977 l
+S
+/F1 9 Tf
+BT
+343 419.38977 Td
+(Result) Tj
+ET
+400 430.38977 m
+400 413.88977 l
+S
+/F1 9 Tf
+BT
+403 419.38977 Td
+(Comments) Tj
+ET
+0.70588 0.70588 0.70588 RG
+45 389.88977 505 27 re
+S
+0 g
+BT
+/F2 9 Tf
+48 403.88977 Td
+(Page 0) Tj
+ET
+95 416.88977 m
+95 389.88977 l
+S
+0 g
+BT
+/F2 9 Tf
+98 403.88977 Td
+(ImageValidator) Tj
+ET
+195 416.88977 m
+195 389.88977 l
+S
+0 g
+BT
+/F2 9 Tf
+198 403.88977 Td
+(Structure Tree) Tj
+ET
+340 416.88977 m
+340 389.88977 l
+S
+0.8 0 0 rg
+BT
+/F2 9 Tf
+343 403.88977 Td
+(Fail) Tj
+ET
+400 416.88977 m
+400 389.88977 l
+S
+0 g
+BT
+/F2 9 Tf
+403 403.88977 Td
+(PDF not tagged ? cannot verify alt) Tj
+ET
+BT
+/F2 9 Tf
+403 392.38977 Td
+(text for images.) Tj
+ET
+0 g
+/F1 11 Tf
+BT
+45 376.88977 Td
+(Validator: Heading Structure Validator) Tj
+ET
+0.70588 0.70588 0.70588 RG
+45 350.38977 505 16.5 re
+S
+/F1 9 Tf
+BT
+48 355.88977 Td
+(Page) Tj
+ET
+95 366.88977 m
+95 350.38977 l
+S
+/F1 9 Tf
+BT
+98 355.88977 Td
+(Validator) Tj
+ET
+195 366.88977 m
+195 350.38977 l
+S
+/F1 9 Tf
+BT
+198 355.88977 Td
+(Check Description) Tj
+ET
+340 366.88977 m
+340 350.38977 l
+S
+/F1 9 Tf
+BT
+343 355.88977 Td
+(Result) Tj
+ET
+400 366.88977 m
+400 350.38977 l
+S
+/F1 9 Tf
+BT
+403 355.88977 Td
+(Comments) Tj
+ET
+0.70588 0.70588 0.70588 RG
+45 303.38977 505 50 re
+S
+0 g
+BT
+/F2 9 Tf
+48 340.38977 Td
+(Page 1) Tj
+ET
+95 353.38977 m
+95 303.38977 l
+S
+0 g
+BT
+/F2 9 Tf
+98 340.38977 Td
+(HeadingStructureV...) Tj
+ET
+195 353.38977 m
+195 303.38977 l
+S
+0 g
+BT
+/F2 9 Tf
+198 340.38977 Td
+(Heuristic Heading) Tj
+ET
+340 353.38977 m
+340 303.38977 l
+S
+0 0.6 0 rg
+BT
+/F2 9 Tf
+343 340.38977 Td
+(Pass) Tj
+ET
+400 353.38977 m
+400 303.38977 l
+S
+0 g
+BT
+/F2 9 Tf
+403 340.38977 Td
+(Possible heading detected:) Tj
+ET
+BT
+/F2 9 Tf
+403 328.88977 Td
+("Acknowledgement) Tj
+ET
+BT
+/F2 9 Tf
+403 317.38977 Td
+(Number:203266690310825" \(Font) Tj
+ET
+BT
+/F2 9 Tf
+403 305.88977 Td
+(size: 50.0pt\)) Tj
+ET
+0 g
+0.96078 0.96078 0.96078 rg
+45 264.88977 505 38.5 re
+f
+0 g
+0.70588 0.70588 0.70588 RG
+45 264.88977 505 38.5 re
+S
+0 g
+BT
+/F2 9 Tf
+48 290.38977 Td
+(Page 1) Tj
+ET
+95 303.38977 m
+95 264.88977 l
+S
+0 g
+BT
+/F2 9 Tf
+98 290.38977 Td
+(HeadingStructureV...) Tj
+ET
+195 303.38977 m
+195 264.88977 l
+S
+0 g
+BT
+/F2 9 Tf
+198 290.38977 Td
+(Heuristic Heading) Tj
+ET
+340 303.38977 m
+340 264.88977 l
+S
+0 0.6 0 rg
+BT
+/F2 9 Tf
+343 290.38977 Td
+(Pass) Tj
+ET
+400 303.38977 m
+400 264.88977 l
+S
+0 g
+BT
+/F2 9 Tf
+403 290.38977 Td
+(Possible heading detected: "Date of) Tj
+ET
+BT
+/F2 9 Tf
+403 278.88977 Td
+(filing : 31-Aug-2025" \(Font size:) Tj
+ET
+BT
+/F2 9 Tf
+403 267.38977 Td
+(50.0pt\)) Tj
+ET
+0 g
+0.70588 0.70588 0.70588 RG
+45 214.88977 505 50 re
+S
+0 g
+BT
+/F2 9 Tf
+48 251.88977 Td
+(Page 1) Tj
+ET
+95 264.88977 m
+95 214.88977 l
+S
+0 g
+BT
+/F2 9 Tf
+98 251.88977 Td
+(HeadingStructureV...) Tj
+ET
+195 264.88977 m
+195 214.88977 l
+S
+0 g
+BT
+/F2 9 Tf
+198 251.88977 Td
+(Heuristic Heading) Tj
+ET
+340 264.88977 m
+340 214.88977 l
+S
+0 0.6 0 rg
+BT
+/F2 9 Tf
+343 251.88977 Td
+(Pass) Tj
+ET
+400 264.88977 m
+400 214.88977 l
+S
+0 g
+BT
+/F2 9 Tf
+403 251.88977 Td
+(Possible heading detected:) Tj
+ET
+BT
+/F2 9 Tf
+403 240.38977 Td
+("INDIAN INCOME TAX RETURN) Tj
+ET
+BT
+/F2 9 Tf
+403 228.88977 Td
+(ACKNOWLEDGEMENT" \(Font) Tj
+ET
+BT
+/F2 9 Tf
+403 217.38977 Td
+(size: 56.0pt\)) Tj
+ET
+0 g
+0.96078 0.96078 0.96078 rg
+45 187.88977 505 27 re
+f
+0 g
+0.70588 0.70588 0.70588 RG
+45 187.88977 505 27 re
+S
+0 g
+BT
+/F2 9 Tf
+48 201.88977 Td
+(Page 1) Tj
+ET
+95 214.88977 m
+95 187.88977 l
+S
+0 g
+BT
+/F2 9 Tf
+98 201.88977 Td
+(HeadingStructureV...) Tj
+ET
+195 214.88977 m
+195 187.88977 l
+S
+0 g
+BT
+/F2 9 Tf
+198 201.88977 Td
+(Heuristic Heading) Tj
+ET
+340 214.88977 m
+340 187.88977 l
+S
+0 0.6 0 rg
+BT
+/F2 9 Tf
+343 201.88977 Td
+(Pass) Tj
+ET
+400 214.88977 m
+400 187.88977 l
+S
+0 g
+BT
+/F2 9 Tf
+403 201.88977 Td
+(Possible heading detected:) Tj
+ET
+BT
+/F2 9 Tf
+403 190.38977 Td
+("Assessment" \(Font size: 50.0pt\)) Tj
+ET
+0 g
+0.70588 0.70588 0.70588 RG
+45 160.88977 505 27 re
+S
+0 g
+BT
+/F2 9 Tf
+48 174.88977 Td
+(Page 1) Tj
+ET
+95 187.88977 m
+95 160.88977 l
+S
+0 g
+BT
+/F2 9 Tf
+98 174.88977 Td
+(HeadingStructureV...) Tj
+ET
+195 187.88977 m
+195 160.88977 l
+S
+0 g
+BT
+/F2 9 Tf
+198 174.88977 Td
+(Heuristic Heading) Tj
+ET
+340 187.88977 m
+340 160.88977 l
+S
+0 0.6 0 rg
+BT
+/F2 9 Tf
+343 174.88977 Td
+(Pass) Tj
+ET
+400 187.88977 m
+400 160.88977 l
+S
+0 g
+BT
+/F2 9 Tf
+403 174.88977 Td
+(Possible heading detected: "Year") Tj
+ET
+BT
+/F2 9 Tf
+403 163.38977 Td
+(\(Font size: 50.0pt\)) Tj
+ET
+0 g
+0.96078 0.96078 0.96078 rg
+45 133.88977 505 27 re
+f
+0 g
+0.70588 0.70588 0.70588 RG
+45 133.88977 505 27 re
+S
+0 g
+BT
+/F2 9 Tf
+48 147.88977 Td
+(Page 1) Tj
+ET
+95 160.88977 m
+95 133.88977 l
+S
+0 g
+BT
+/F2 9 Tf
+98 147.88977 Td
+(HeadingStructureV...) Tj
+ET
+195 160.88977 m
+195 133.88977 l
+S
+0 g
+BT
+/F2 9 Tf
+198 147.88977 Td
+(Heuristic Heading) Tj
+ET
+340 160.88977 m
+340 133.88977 l
+S
+0 0.6 0 rg
+BT
+/F2 9 Tf
+343 147.88977 Td
+(Pass) Tj
+ET
+400 160.88977 m
+400 133.88977 l
+S
+0 g
+BT
+/F2 9 Tf
+403 147.88977 Td
+(Possible heading detected:) Tj
+ET
+BT
+/F2 9 Tf
+403 136.38977 Td
+("2025-26" \(Font size: 50.0pt\)) Tj
+ET
+0 g
+0.70588 0.70588 0.70588 RG
+45 106.88977 505 27 re
+S
+0 g
+BT
+/F2 9 Tf
+48 120.88977 Td
+(Page 0) Tj
+ET
+95 133.88977 m
+95 106.88977 l
+S
+0 g
+BT
+/F2 9 Tf
+98 120.88977 Td
+(HeadingStructureV...) Tj
+ET
+195 133.88977 m
+195 106.88977 l
+S
+0 g
+BT
+/F2 9 Tf
+198 120.88977 Td
+(Heading Presence) Tj
+ET
+340 133.88977 m
+340 106.88977 l
+S
+0 0.6 0 rg
+BT
+/F2 9 Tf
+343 120.88977 Td
+(Pass) Tj
+ET
+400 133.88977 m
+400 106.88977 l
+S
+0 g
+BT
+/F2 9 Tf
+403 120.88977 Td
+(Heuristic headings detected) Tj
+ET
+BT
+/F2 9 Tf
+403 109.38977 Td
+(successfully.) Tj
+ET
+0 g
+0.96078 0.96078 0.96078 rg
+45 91.38977 505 15.5 re
+f
+0 g
+0.70588 0.70588 0.70588 RG
+45 91.38977 505 15.5 re
+S
+0 g
+BT
+/F2 9 Tf
+48 93.88977 Td
+(Page 0) Tj
+ET
+95 106.88977 m
+95 91.38977 l
+S
+0 g
+BT
+/F2 9 Tf
+98 93.88977 Td
+(HeadingStructureV...) Tj
+ET
+195 106.88977 m
+195 91.38977 l
+S
+0 g
+BT
+/F2 9 Tf
+198 93.88977 Td
+(Paragraph Tagging) Tj
+ET
+340 106.88977 m
+340 91.38977 l
+S
+0.8 0 0 rg
+BT
+/F2 9 Tf
+343 93.88977 Td
+(Fail) Tj
+ET
+400 106.88977 m
+400 91.38977 l
+S
+0 g
+BT
+/F2 9 Tf
+403 93.88977 Td
+(No paragraph \(<P>\) tags found.) Tj
+ET
+0 g
+
+endstream
+endobj
+6 0 obj
+<<
+/Length 56
+/Filter /FlateDecode
+>>
+stream
+xú”w3R∞PI„r
+·227“336∑0R06PI·“HLOU0T»OS0“T…‚r· ˛H
+≠
+endstream
+endobj
+7 0 obj
+<<
+/Font 11 0 R
+>>
+endobj
+8 0 obj
+<<
+/Length 12300
+>>
+stream
+/F1 11 Tf
+BT
+45 781.88977 Td
+(Validator: Logical Reading Order Validator) Tj
+ET
+0.70588 0.70588 0.70588 RG
+45 755.38977 505 16.5 re
+S
+/F1 9 Tf
+BT
+48 760.88977 Td
+(Page) Tj
+ET
+95 771.88977 m
+95 755.38977 l
+S
+/F1 9 Tf
+BT
+98 760.88977 Td
+(Validator) Tj
+ET
+195 771.88977 m
+195 755.38977 l
+S
+/F1 9 Tf
+BT
+198 760.88977 Td
+(Check Description) Tj
+ET
+340 771.88977 m
+340 755.38977 l
+S
+/F1 9 Tf
+BT
+343 760.88977 Td
+(Result) Tj
+ET
+400 771.88977 m
+400 755.38977 l
+S
+/F1 9 Tf
+BT
+403 760.88977 Td
+(Comments) Tj
+ET
+0.70588 0.70588 0.70588 RG
+45 731.38977 505 27 re
+S
+0 g
+BT
+/F2 9 Tf
+48 745.38977 Td
+(Page 0) Tj
+ET
+95 758.38977 m
+95 731.38977 l
+S
+0 g
+BT
+/F2 9 Tf
+98 745.38977 Td
+(LogicalReadingOrd...) Tj
+ET
+195 758.38977 m
+195 731.38977 l
+S
+0 g
+BT
+/F2 9 Tf
+198 745.38977 Td
+(Reading Order Tags) Tj
+ET
+340 758.38977 m
+340 731.38977 l
+S
+0.8 0 0 rg
+BT
+/F2 9 Tf
+343 745.38977 Td
+(Fail) Tj
+ET
+400 758.38977 m
+400 731.38977 l
+S
+0 g
+BT
+/F2 9 Tf
+403 745.38977 Td
+(No structure tree found \(PDF not) Tj
+ET
+BT
+/F2 9 Tf
+403 733.88977 Td
+(tagged\).) Tj
+ET
+0 g
+0.96078 0.96078 0.96078 rg
+45 704.38977 505 27 re
+f
+0 g
+0.70588 0.70588 0.70588 RG
+45 704.38977 505 27 re
+S
+0 g
+BT
+/F2 9 Tf
+48 718.38977 Td
+(Page 0) Tj
+ET
+95 731.38977 m
+95 704.38977 l
+S
+0 g
+BT
+/F2 9 Tf
+98 718.38977 Td
+(LogicalReadingOrd...) Tj
+ET
+195 731.38977 m
+195 704.38977 l
+S
+0 g
+BT
+/F2 9 Tf
+198 718.38977 Td
+(Page Content Order vs Tag Order) Tj
+ET
+340 731.38977 m
+340 704.38977 l
+S
+0.8 0 0 rg
+BT
+/F2 9 Tf
+343 718.38977 Td
+(Fail) Tj
+ET
+400 731.38977 m
+400 704.38977 l
+S
+0 g
+BT
+/F2 9 Tf
+403 718.38977 Td
+(Cannot compare visual vs tag order) Tj
+ET
+BT
+/F2 9 Tf
+403 706.88977 Td
+(without structure tree.) Tj
+ET
+0 g
+0.70588 0.70588 0.70588 RG
+45 677.38977 505 27 re
+S
+0 g
+BT
+/F2 9 Tf
+48 691.38977 Td
+(Page 0) Tj
+ET
+95 704.38977 m
+95 677.38977 l
+S
+0 g
+BT
+/F2 9 Tf
+98 691.38977 Td
+(LogicalReadingOrd...) Tj
+ET
+195 704.38977 m
+195 677.38977 l
+S
+0 g
+BT
+/F2 9 Tf
+198 691.38977 Td
+(Tab Sequence) Tj
+ET
+340 704.38977 m
+340 677.38977 l
+S
+0.8 0 0 rg
+BT
+/F2 9 Tf
+343 691.38977 Td
+(Fail) Tj
+ET
+400 704.38977 m
+400 677.38977 l
+S
+0 g
+BT
+/F2 9 Tf
+403 691.38977 Td
+(Cannot validate tabbing without) Tj
+ET
+BT
+/F2 9 Tf
+403 679.88977 Td
+(structure information.) Tj
+ET
+0 g
+/F1 11 Tf
+BT
+45 664.38977 Td
+(Validator: Link & Navigation Validator) Tj
+ET
+0.70588 0.70588 0.70588 RG
+45 637.88977 505 16.5 re
+S
+/F1 9 Tf
+BT
+48 643.38977 Td
+(Page) Tj
+ET
+95 654.38977 m
+95 637.88977 l
+S
+/F1 9 Tf
+BT
+98 643.38977 Td
+(Validator) Tj
+ET
+195 654.38977 m
+195 637.88977 l
+S
+/F1 9 Tf
+BT
+198 643.38977 Td
+(Check Description) Tj
+ET
+340 654.38977 m
+340 637.88977 l
+S
+/F1 9 Tf
+BT
+343 643.38977 Td
+(Result) Tj
+ET
+400 654.38977 m
+400 637.88977 l
+S
+/F1 9 Tf
+BT
+403 643.38977 Td
+(Comments) Tj
+ET
+0.70588 0.70588 0.70588 RG
+45 625.38977 505 15.5 re
+S
+0 g
+BT
+/F2 9 Tf
+48 627.88977 Td
+(Page 0) Tj
+ET
+95 640.88977 m
+95 625.38977 l
+S
+0 g
+BT
+/F2 9 Tf
+98 627.88977 Td
+(LinkNavigationVal...) Tj
+ET
+195 640.88977 m
+195 625.38977 l
+S
+0 g
+BT
+/F2 9 Tf
+198 627.88977 Td
+(Bookmarks Structure) Tj
+ET
+340 640.88977 m
+340 625.38977 l
+S
+0.8 0 0 rg
+BT
+/F2 9 Tf
+343 627.88977 Td
+(Fail) Tj
+ET
+400 640.88977 m
+400 625.38977 l
+S
+0 g
+BT
+/F2 9 Tf
+403 627.88977 Td
+(No bookmarks found.) Tj
+ET
+0 g
+0.96078 0.96078 0.96078 rg
+45 598.38977 505 27 re
+f
+0 g
+0.70588 0.70588 0.70588 RG
+45 598.38977 505 27 re
+S
+0 g
+BT
+/F2 9 Tf
+48 612.38977 Td
+(Page 0) Tj
+ET
+95 625.38977 m
+95 598.38977 l
+S
+0 g
+BT
+/F2 9 Tf
+98 612.38977 Td
+(LinkNavigationVal...) Tj
+ET
+195 625.38977 m
+195 598.38977 l
+S
+0 g
+BT
+/F2 9 Tf
+198 612.38977 Td
+(Page Titles / Headings) Tj
+ET
+340 625.38977 m
+340 598.38977 l
+S
+0 0.6 0 rg
+BT
+/F2 9 Tf
+343 612.38977 Td
+(Pass) Tj
+ET
+400 625.38977 m
+400 598.38977 l
+S
+0 g
+BT
+/F2 9 Tf
+403 612.38977 Td
+(Document title found:) Tj
+ET
+BT
+/F2 9 Tf
+403 600.88977 Td
+(Acknowledgement PDF ITR1) Tj
+ET
+0 g
+/F1 11 Tf
+BT
+45 585.38977 Td
+(Validator: Forms & Fields Validator) Tj
+ET
+0.70588 0.70588 0.70588 RG
+45 558.88977 505 16.5 re
+S
+/F1 9 Tf
+BT
+48 564.38977 Td
+(Page) Tj
+ET
+95 575.38977 m
+95 558.88977 l
+S
+/F1 9 Tf
+BT
+98 564.38977 Td
+(Validator) Tj
+ET
+195 575.38977 m
+195 558.88977 l
+S
+/F1 9 Tf
+BT
+198 564.38977 Td
+(Check Description) Tj
+ET
+340 575.38977 m
+340 558.88977 l
+S
+/F1 9 Tf
+BT
+343 564.38977 Td
+(Result) Tj
+ET
+400 575.38977 m
+400 558.88977 l
+S
+/F1 9 Tf
+BT
+403 564.38977 Td
+(Comments) Tj
+ET
+0.70588 0.70588 0.70588 RG
+45 546.38977 505 15.5 re
+S
+0 g
+BT
+/F2 9 Tf
+48 548.88977 Td
+(Page 0) Tj
+ET
+95 561.88977 m
+95 546.38977 l
+S
+0 g
+BT
+/F2 9 Tf
+98 548.88977 Td
+(FieldFormValidator) Tj
+ET
+195 561.88977 m
+195 546.38977 l
+S
+0 g
+BT
+/F2 9 Tf
+198 548.88977 Td
+(Form Presence) Tj
+ET
+340 561.88977 m
+340 546.38977 l
+S
+0.8 0 0 rg
+BT
+/F2 9 Tf
+343 548.88977 Td
+(Fail) Tj
+ET
+400 561.88977 m
+400 546.38977 l
+S
+0 g
+BT
+/F2 9 Tf
+403 548.88977 Td
+(No AcroForm found in document.) Tj
+ET
+0 g
+/F1 11 Tf
+BT
+45 533.38977 Td
+(Validator: Text & Fonts Validator) Tj
+ET
+0.70588 0.70588 0.70588 RG
+45 506.88977 505 16.5 re
+S
+/F1 9 Tf
+BT
+48 512.38977 Td
+(Page) Tj
+ET
+95 523.38977 m
+95 506.88977 l
+S
+/F1 9 Tf
+BT
+98 512.38977 Td
+(Validator) Tj
+ET
+195 523.38977 m
+195 506.88977 l
+S
+/F1 9 Tf
+BT
+198 512.38977 Td
+(Check Description) Tj
+ET
+340 523.38977 m
+340 506.88977 l
+S
+/F1 9 Tf
+BT
+343 512.38977 Td
+(Result) Tj
+ET
+400 523.38977 m
+400 506.88977 l
+S
+/F1 9 Tf
+BT
+403 512.38977 Td
+(Comments) Tj
+ET
+0.70588 0.70588 0.70588 RG
+45 494.38977 505 15.5 re
+S
+0 g
+BT
+/F2 9 Tf
+48 496.88977 Td
+(Page 1) Tj
+ET
+95 509.88977 m
+95 494.38977 l
+S
+0 g
+BT
+/F2 9 Tf
+98 496.88977 Td
+(TextAndFontsValid...) Tj
+ET
+195 509.88977 m
+195 494.38977 l
+S
+0 g
+BT
+/F2 9 Tf
+198 496.88977 Td
+(Embedded Fonts) Tj
+ET
+340 509.88977 m
+340 494.38977 l
+S
+0 0.6 0 rg
+BT
+/F2 9 Tf
+343 496.88977 Td
+(Pass) Tj
+ET
+400 509.88977 m
+400 494.38977 l
+S
+0 g
+BT
+/F2 9 Tf
+403 496.88977 Td
+(Font embedded: DejaVuSans-Bold) Tj
+ET
+0 g
+0.96078 0.96078 0.96078 rg
+45 467.38977 505 27 re
+f
+0 g
+0.70588 0.70588 0.70588 RG
+45 467.38977 505 27 re
+S
+0 g
+BT
+/F2 9 Tf
+48 481.38977 Td
+(Page 1) Tj
+ET
+95 494.38977 m
+95 467.38977 l
+S
+0 g
+BT
+/F2 9 Tf
+98 481.38977 Td
+(TextAndFontsValid...) Tj
+ET
+195 494.38977 m
+195 467.38977 l
+S
+0 g
+BT
+/F2 9 Tf
+198 481.38977 Td
+(Unicode Mapping) Tj
+ET
+340 494.38977 m
+340 467.38977 l
+S
+0.8 0 0 rg
+BT
+/F2 9 Tf
+343 481.38977 Td
+(Fail) Tj
+ET
+400 494.38977 m
+400 467.38977 l
+S
+0 g
+BT
+/F2 9 Tf
+403 481.38977 Td
+(Missing ToUnicode CMap:) Tj
+ET
+BT
+/F2 9 Tf
+403 469.88977 Td
+(DejaVuSans-Bold) Tj
+ET
+0 g
+0.70588 0.70588 0.70588 RG
+45 451.88977 505 15.5 re
+S
+0 g
+BT
+/F2 9 Tf
+48 454.38977 Td
+(Page 1) Tj
+ET
+95 467.38977 m
+95 451.88977 l
+S
+0 g
+BT
+/F2 9 Tf
+98 454.38977 Td
+(TextAndFontsValid...) Tj
+ET
+195 467.38977 m
+195 451.88977 l
+S
+0 g
+BT
+/F2 9 Tf
+198 454.38977 Td
+(Embedded Fonts) Tj
+ET
+340 467.38977 m
+340 451.88977 l
+S
+0 0.6 0 rg
+BT
+/F2 9 Tf
+343 454.38977 Td
+(Pass) Tj
+ET
+400 467.38977 m
+400 451.88977 l
+S
+0 g
+BT
+/F2 9 Tf
+403 454.38977 Td
+(Font embedded: DejaVuSans) Tj
+ET
+0 g
+0.96078 0.96078 0.96078 rg
+45 424.88977 505 27 re
+f
+0 g
+0.70588 0.70588 0.70588 RG
+45 424.88977 505 27 re
+S
+0 g
+BT
+/F2 9 Tf
+48 438.88977 Td
+(Page 1) Tj
+ET
+95 451.88977 m
+95 424.88977 l
+S
+0 g
+BT
+/F2 9 Tf
+98 438.88977 Td
+(TextAndFontsValid...) Tj
+ET
+195 451.88977 m
+195 424.88977 l
+S
+0 g
+BT
+/F2 9 Tf
+198 438.88977 Td
+(Unicode Mapping) Tj
+ET
+340 451.88977 m
+340 424.88977 l
+S
+0 0.6 0 rg
+BT
+/F2 9 Tf
+343 438.88977 Td
+(Pass) Tj
+ET
+400 451.88977 m
+400 424.88977 l
+S
+0 g
+BT
+/F2 9 Tf
+403 438.88977 Td
+(Valid ToUnicode CMap:) Tj
+ET
+BT
+/F2 9 Tf
+403 427.38977 Td
+(DejaVuSans) Tj
+ET
+0 g
+/F1 11 Tf
+BT
+45 411.88977 Td
+(Validator: Security & Accessibility Validator) Tj
+ET
+0.70588 0.70588 0.70588 RG
+45 385.38977 505 16.5 re
+S
+/F1 9 Tf
+BT
+48 390.88977 Td
+(Page) Tj
+ET
+95 401.88977 m
+95 385.38977 l
+S
+/F1 9 Tf
+BT
+98 390.88977 Td
+(Validator) Tj
+ET
+195 401.88977 m
+195 385.38977 l
+S
+/F1 9 Tf
+BT
+198 390.88977 Td
+(Check Description) Tj
+ET
+340 401.88977 m
+340 385.38977 l
+S
+/F1 9 Tf
+BT
+343 390.88977 Td
+(Result) Tj
+ET
+400 401.88977 m
+400 385.38977 l
+S
+/F1 9 Tf
+BT
+403 390.88977 Td
+(Comments) Tj
+ET
+0.70588 0.70588 0.70588 RG
+45 361.38977 505 27 re
+S
+0 g
+BT
+/F2 9 Tf
+48 375.38977 Td
+(Page 0) Tj
+ET
+95 388.38977 m
+95 361.38977 l
+S
+0 g
+BT
+/F2 9 Tf
+98 375.38977 Td
+(SecurityAndAccess...) Tj
+ET
+195 388.38977 m
+195 361.38977 l
+S
+0 g
+BT
+/F2 9 Tf
+198 375.38977 Td
+(Password Protection) Tj
+ET
+340 388.38977 m
+340 361.38977 l
+S
+0 0.6 0 rg
+BT
+/F2 9 Tf
+343 375.38977 Td
+(Pass) Tj
+ET
+400 388.38977 m
+400 361.38977 l
+S
+0 g
+BT
+/F2 9 Tf
+403 375.38977 Td
+(PDF is not encrypted or password) Tj
+ET
+BT
+/F2 9 Tf
+403 363.88977 Td
+(protected.) Tj
+ET
+0 g
+0.96078 0.96078 0.96078 rg
+45 334.38977 505 27 re
+f
+0 g
+0.70588 0.70588 0.70588 RG
+45 334.38977 505 27 re
+S
+0 g
+BT
+/F2 9 Tf
+48 348.38977 Td
+(Page 0) Tj
+ET
+95 361.38977 m
+95 334.38977 l
+S
+0 g
+BT
+/F2 9 Tf
+98 348.38977 Td
+(SecurityAndAccess...) Tj
+ET
+195 361.38977 m
+195 334.38977 l
+S
+0 g
+BT
+/F2 9 Tf
+198 348.38977 Td
+(Copy/Paste Restriction) Tj
+ET
+340 361.38977 m
+340 334.38977 l
+S
+0 0.6 0 rg
+BT
+/F2 9 Tf
+343 348.38977 Td
+(Pass) Tj
+ET
+400 361.38977 m
+400 334.38977 l
+S
+0 g
+BT
+/F2 9 Tf
+403 348.38977 Td
+(Text extraction allowed \(accessible) Tj
+ET
+BT
+/F2 9 Tf
+403 336.88977 Td
+(to screen readers\).) Tj
+ET
+0 g
+0.70588 0.70588 0.70588 RG
+45 307.38977 505 27 re
+S
+0 g
+BT
+/F2 9 Tf
+48 321.38977 Td
+(Page 0) Tj
+ET
+95 334.38977 m
+95 307.38977 l
+S
+0 g
+BT
+/F2 9 Tf
+98 321.38977 Td
+(SecurityAndAccess...) Tj
+ET
+195 334.38977 m
+195 307.38977 l
+S
+0 g
+BT
+/F2 9 Tf
+198 321.38977 Td
+(Digital Signatures) Tj
+ET
+340 334.38977 m
+340 307.38977 l
+S
+0 0.4 0.8 rg
+BT
+/F2 9 Tf
+343 321.38977 Td
+(Info) Tj
+ET
+400 334.38977 m
+400 307.38977 l
+S
+0 g
+BT
+/F2 9 Tf
+403 321.38977 Td
+(No digital signatures found in) Tj
+ET
+BT
+/F2 9 Tf
+403 309.88977 Td
+(document.) Tj
+ET
+0 g
+/F1 11 Tf
+BT
+45 294.38977 Td
+(Validator: Additional A11Y Validator) Tj
+ET
+0.70588 0.70588 0.70588 RG
+45 267.88977 505 16.5 re
+S
+/F1 9 Tf
+BT
+48 273.38977 Td
+(Page) Tj
+ET
+95 284.38977 m
+95 267.88977 l
+S
+/F1 9 Tf
+BT
+98 273.38977 Td
+(Validator) Tj
+ET
+195 284.38977 m
+195 267.88977 l
+S
+/F1 9 Tf
+BT
+198 273.38977 Td
+(Check Description) Tj
+ET
+340 284.38977 m
+340 267.88977 l
+S
+/F1 9 Tf
+BT
+343 273.38977 Td
+(Result) Tj
+ET
+400 284.38977 m
+400 267.88977 l
+S
+/F1 9 Tf
+BT
+403 273.38977 Td
+(Comments) Tj
+ET
+0.70588 0.70588 0.70588 RG
+45 243.88977 505 27 re
+S
+0 g
+BT
+/F2 9 Tf
+48 257.88977 Td
+(Page 0) Tj
+ET
+95 270.88977 m
+95 243.88977 l
+S
+0 g
+BT
+/F2 9 Tf
+98 257.88977 Td
+(AdditionalA11YVal...) Tj
+ET
+195 270.88977 m
+195 243.88977 l
+S
+0 g
+BT
+/F2 9 Tf
+198 257.88977 Td
+(Bookmarks/Outline) Tj
+ET
+340 270.88977 m
+340 243.88977 l
+S
+0.8 0 0 rg
+BT
+/F2 9 Tf
+343 257.88977 Td
+(Fail) Tj
+ET
+400 270.88977 m
+400 243.88977 l
+S
+0 g
+BT
+/F2 9 Tf
+403 257.88977 Td
+(No bookmarks or outline found in) Tj
+ET
+BT
+/F2 9 Tf
+403 246.38977 Td
+(the document.) Tj
+ET
+0 g
+0.96078 0.96078 0.96078 rg
+45 216.88977 505 27 re
+f
+0 g
+0.70588 0.70588 0.70588 RG
+45 216.88977 505 27 re
+S
+0 g
+BT
+/F2 9 Tf
+48 230.88977 Td
+(Page 0) Tj
+ET
+95 243.88977 m
+95 216.88977 l
+S
+0 g
+BT
+/F2 9 Tf
+98 230.88977 Td
+(AdditionalA11YVal...) Tj
+ET
+195 243.88977 m
+195 216.88977 l
+S
+0 g
+BT
+/F2 9 Tf
+198 230.88977 Td
+(Language Changes Inline) Tj
+ET
+340 243.88977 m
+340 216.88977 l
+S
+0.8 0 0 rg
+BT
+/F2 9 Tf
+343 230.88977 Td
+(Fail) Tj
+ET
+400 243.88977 m
+400 216.88977 l
+S
+0 g
+BT
+/F2 9 Tf
+403 230.88977 Td
+(No document-level language) Tj
+ET
+BT
+/F2 9 Tf
+403 219.38977 Td
+(specified.) Tj
+ET
+0 g
+0.70588 0.70588 0.70588 RG
+45 189.88977 505 27 re
+S
+0 g
+BT
+/F2 9 Tf
+48 203.88977 Td
+(Page 0) Tj
+ET
+95 216.88977 m
+95 189.88977 l
+S
+0 g
+BT
+/F2 9 Tf
+98 203.88977 Td
+(AdditionalA11YVal...) Tj
+ET
+195 216.88977 m
+195 189.88977 l
+S
+0 g
+BT
+/F2 9 Tf
+198 203.88977 Td
+(Language Changes Inline) Tj
+ET
+340 216.88977 m
+340 189.88977 l
+S
+0.90196 0.54902 0 rg
+BT
+/F2 9 Tf
+343 203.88977 Td
+(Warning) Tj
+ET
+400 216.88977 m
+400 189.88977 l
+S
+0 g
+BT
+/F2 9 Tf
+403 203.88977 Td
+(No metadata section found to verify) Tj
+ET
+BT
+/F2 9 Tf
+403 192.38977 Td
+(inline languages.) Tj
+ET
+0 g
+0.96078 0.96078 0.96078 rg
+45 162.88977 505 27 re
+f
+0 g
+0.70588 0.70588 0.70588 RG
+45 162.88977 505 27 re
+S
+0 g
+BT
+/F2 9 Tf
+48 176.88977 Td
+(Page 0) Tj
+ET
+95 189.88977 m
+95 162.88977 l
+S
+0 g
+BT
+/F2 9 Tf
+98 176.88977 Td
+(AdditionalA11YVal...) Tj
+ET
+195 189.88977 m
+195 162.88977 l
+S
+0 g
+BT
+/F2 9 Tf
+198 176.88977 Td
+(Logical Page Labels) Tj
+ET
+340 189.88977 m
+340 162.88977 l
+S
+0.8 0 0 rg
+BT
+/F2 9 Tf
+343 176.88977 Td
+(Fail) Tj
+ET
+400 189.88977 m
+400 162.88977 l
+S
+0 g
+BT
+/F2 9 Tf
+403 176.88977 Td
+(No logical page labels found \(visual) Tj
+ET
+BT
+/F2 9 Tf
+403 165.38977 Td
+(numbering mismatch possible\).) Tj
+ET
+0 g
+
+endstream
+endobj
+9 0 obj
+<<
+/Length 56
+/Filter /FlateDecode
+>>
+stream
+xú”w3R∞PI„r
+·227“336∑0R06PI·“HLOU0R»OS0“T…‚r· ˛V
+Æ
+endstream
+endobj
+10 0 obj
+<<
+/Font 12 0 R
+>>
+endobj
+11 0 obj
+<<
+/F1 13 0 R
+/F2 14 0 R
+>>
+endobj
+12 0 obj
+<<
+/F1 13 0 R
+/F2 14 0 R
+>>
+endobj
+13 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+>>
+endobj
+14 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+>>
+endobj
+xref
+0 15
+0000000000 65535 f
+0000000015 00000 n
+0000000078 00000 n
+0000000141 00000 n
+0000000268 00000 n
+0000000396 00000 n
+0000012336 00000 n
+0000012465 00000 n
+0000012499 00000 n
+0000024854 00000 n
+0000024983 00000 n
+0000025018 00000 n
+0000025062 00000 n
+0000025106 00000 n
+0000025209 00000 n
+trailer
+<<
+/Root 1 0 R
+/ID [<4D9060EB8CBB4977609BE78D00D047E7> <4D9060EB8CBB4977609BE78D00D047E7>]
+/Size 15
+>>
+startxref
+25307
+%%EOF
